@@ -1,0 +1,100 @@
+.orders-page {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.orders-title {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.order-card {
+  background: #f6ffe8;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.order-table th,
+.order-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+.order-table th {
+  background: #eaffc9;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.order-total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.payment-box {
+  margin-top: 15px;
+}
+
+.payment-box label {
+  margin-right: 20px;
+}
+
+.pay-btn {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: #ff7a18;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-order-btn {
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.delete-order-btn:hover {
+  background: #d9363e;
+}
+.pay-btn {
+  margin-top: 10px;
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #28a745, #218838);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.pay-btn:hover {
+  opacity: 0.9;
+}

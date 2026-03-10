@@ -1,0 +1,28 @@
+.admin-navbar {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  background: #ffffff;
+  padding: 14px 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  margin: 25px auto;
+  width: fit-content;
+}
+
+.nav-item {
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav-item.active {
+  background: #fc8019;
+  color: white;
+}
+
+.logout {
+  color: #e53935;
+}

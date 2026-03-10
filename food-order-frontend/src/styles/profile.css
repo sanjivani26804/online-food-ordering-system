@@ -1,0 +1,26 @@
+.profile-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  width: 100%;
+}
+
+.profile-card {
+  width: 360px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+.profile-card button {
+  margin-top: 15px;
+  padding: 10px 16px;
+  border: none;
+  background: #fc8019;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
